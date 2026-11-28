@@ -9,22 +9,22 @@ This repository answers one question each morning: **what useful technical conce
 
 | Field | Value |
 |---|---|
-| Day | **108** |
-| Topic | **[Technical debt](learning/2026-11-28-technical-debt.md)** |
+| Day | **109** |
+| Topic | **[Writing an ADR](learning/2026-11-29-writing-an-adr.md)** |
 | Track | Engineering Practice |
 | Time box | 45–60 minutes |
-| Curriculum position | 108 of 110 |
-| Next | Writing an ADR |
+| Curriculum position | 109 of 110 |
+| Next | Debugging systematically |
 
 ### Focus
 
-Bedakan deliberate debt, accidental complexity, interest, prioritization, dan measurable impact.
+Dokumentasikan context, decision, alternatives, consequences, dan status.
 
 ### Practical task
 
-Pilih satu debt dan tulis alasan bisnis untuk memperbaikinya.
+Tulis ADR pemilihan PostgreSQL dibanding MongoDB.
 
-[Open today's complete lesson →](learning/2026-11-28-technical-debt.md)
+[Open today's complete lesson →](learning/2026-11-29-writing-an-adr.md)
 
 <!-- DAILY_LEARNING:END -->
 
