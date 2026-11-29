@@ -9,22 +9,22 @@ This repository answers one question each morning: **what useful technical conce
 
 | Field | Value |
 |---|---|
-| Day | **109** |
-| Topic | **[Writing an ADR](learning/2026-11-29-writing-an-adr.md)** |
+| Day | **110** |
+| Topic | **[Debugging systematically](learning/2026-11-30-debugging-systematically.md)** |
 | Track | Engineering Practice |
 | Time box | 45–60 minutes |
-| Curriculum position | 109 of 110 |
-| Next | Debugging systematically |
+| Curriculum position | 110 of 110 |
+| Next | REST vs GraphQL vs SOAP |
 
 ### Focus
 
-Dokumentasikan context, decision, alternatives, consequences, dan status.
+Gunakan reproduction, hypothesis, evidence, isolation, instrumentation, dan regression test.
 
 ### Practical task
 
-Tulis ADR pemilihan PostgreSQL dibanding MongoDB.
+Debug contoh bug dengan membuat daftar hipotesis sebelum mengubah kode.
 
-[Open today's complete lesson →](learning/2026-11-29-writing-an-adr.md)
+[Open today's complete lesson →](learning/2026-11-30-debugging-systematically.md)
 
 <!-- DAILY_LEARNING:END -->
 
