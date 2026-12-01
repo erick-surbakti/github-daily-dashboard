@@ -9,22 +9,22 @@ This repository answers one question each morning: **what useful technical conce
 
 | Field | Value |
 |---|---|
-| Day | **110** |
-| Topic | **[Debugging systematically](learning/2026-11-30-debugging-systematically.md)** |
-| Track | Engineering Practice |
+| Day | **111** |
+| Topic | **[REST vs GraphQL vs SOAP](learning/2026-12-01-rest-vs-graphql-vs-soap.md)** |
+| Track | API & Web |
 | Time box | 45–60 minutes |
-| Curriculum position | 110 of 110 |
-| Next | REST vs GraphQL vs SOAP |
+| Curriculum position | 1 of 110 |
+| Next | HTTP methods and idempotency |
 
 ### Focus
 
-Gunakan reproduction, hypothesis, evidence, isolation, instrumentation, dan regression test.
+Bandingkan resource-oriented REST, query-driven GraphQL, dan contract-heavy SOAP. Pahami bentuk request, response, schema, caching, serta error handling.
 
 ### Practical task
 
-Debug contoh bug dengan membuat daftar hipotesis sebelum mengubah kode.
+Rancang endpoint pencarian film yang sama dalam REST, GraphQL, dan SOAP. Tulis kapan masing-masing pilihan masuk akal.
 
-[Open today's complete lesson →](learning/2026-11-30-debugging-systematically.md)
+[Open today's complete lesson →](learning/2026-12-01-rest-vs-graphql-vs-soap.md)
 
 <!-- DAILY_LEARNING:END -->
 
