@@ -9,22 +9,22 @@ This repository answers one question each morning: **what useful technical conce
 
 | Field | Value |
 |---|---|
-| Day | **111** |
-| Topic | **[REST vs GraphQL vs SOAP](learning/2026-12-01-rest-vs-graphql-vs-soap.md)** |
+| Day | **112** |
+| Topic | **[HTTP methods and idempotency](learning/2026-12-02-http-methods-and-idempotency.md)** |
 | Track | API & Web |
 | Time box | 45–60 minutes |
-| Curriculum position | 1 of 110 |
-| Next | HTTP methods and idempotency |
+| Curriculum position | 2 of 110 |
+| Next | HTTP status codes that matter |
 
 ### Focus
 
-Bandingkan resource-oriented REST, query-driven GraphQL, dan contract-heavy SOAP. Pahami bentuk request, response, schema, caching, serta error handling.
+Pahami GET, POST, PUT, PATCH, DELETE, safe methods, dan dampak retry terhadap idempotency.
 
 ### Practical task
 
-Rancang endpoint pencarian film yang sama dalam REST, GraphQL, dan SOAP. Tulis kapan masing-masing pilihan masuk akal.
+Desain API pembayaran yang aman ketika client mengirim request dua kali.
 
-[Open today's complete lesson →](learning/2026-12-01-rest-vs-graphql-vs-soap.md)
+[Open today's complete lesson →](learning/2026-12-02-http-methods-and-idempotency.md)
 
 <!-- DAILY_LEARNING:END -->
 
