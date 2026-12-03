@@ -9,22 +9,22 @@ This repository answers one question each morning: **what useful technical conce
 
 | Field | Value |
 |---|---|
-| Day | **112** |
-| Topic | **[HTTP methods and idempotency](learning/2026-12-02-http-methods-and-idempotency.md)** |
+| Day | **114** |
+| Topic | **[Headers, cookies, and tokens](learning/2026-12-04-headers-cookies-and-tokens.md)** |
 | Track | API & Web |
 | Time box | 45–60 minutes |
-| Curriculum position | 2 of 110 |
-| Next | HTTP status codes that matter |
+| Curriculum position | 4 of 110 |
+| Next | API pagination patterns |
 
 ### Focus
 
-Pahami GET, POST, PUT, PATCH, DELETE, safe methods, dan dampak retry terhadap idempotency.
+Pelajari fungsi Content-Type, Accept, Authorization, Cache-Control, Cookie, dan Set-Cookie.
 
 ### Practical task
 
-Desain API pembayaran yang aman ketika client mengirim request dua kali.
+Inspect satu request browser dan jelaskan lima header terpentingnya.
 
-[Open today's complete lesson →](learning/2026-12-02-http-methods-and-idempotency.md)
+[Open today's complete lesson →](learning/2026-12-04-headers-cookies-and-tokens.md)
 
 <!-- DAILY_LEARNING:END -->
 
